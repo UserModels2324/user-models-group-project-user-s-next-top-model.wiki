@@ -1,9 +1,6 @@
 # 1. Optimize timing of learning sessions
 ## **System Basics**
-System that suggests breaks or end of study session / optimal time to start new session
-Algorithm tracks non-optimal behavior -> suggest break
-Tracking of optimal moments to suggest new learning sessions, send notifications
-Suggest optimal moments (or times) of the day to start a session that is specific to each person
+We want to design a system that suggests breaks or even the end of a study session when peoples overall performance decreases. Furthermore, the system should also send notifications to start a study session at optimal times during the day. This can only be done once the system learns the time of day that a person is most productive. This can be different for each person and will be determined based on earlier usage of the SlimStampen app while keeping the spacing effect in mind. More specifics will be described in the Algorithm section.
 
 ## **Algorithm**
 

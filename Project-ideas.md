@@ -1,4 +1,4 @@
-# 1. Optimize learning sessions
+# 1. Optimize timing of learning sessions
 ## **System Basics**
 System that suggests breaks or end of study session / optimal time to start new session
 Algorithm tracks non-optimal behavior -> suggest break

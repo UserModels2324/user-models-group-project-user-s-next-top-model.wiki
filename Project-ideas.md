@@ -4,6 +4,7 @@
 Algorithm tracks non-optimal behavior -> suggest break
 Tracking of optimal moments to suggest new learning sessions, send notifications
 Suggest optimal moments (or times) of the day to start a session that is specific to each person
+
 **Algorithm**
 
 **Interface**

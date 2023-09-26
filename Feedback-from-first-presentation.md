@@ -1,0 +1,1 @@
+We presented two possible ideas and were advised to only pick one although both were feasible. Testing of our model should preferably be possible in one sitting. If that is not possible we need to plan well ahead. Always keep the user specific aspect of the design in mind otherwise it's not a user model adaptation.

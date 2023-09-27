@@ -3,7 +3,9 @@ We have decided to go with the suggest-a-break system. By calculating the averag
 
 # Cold start problem
 The cold start problem for us would entail that the system is suggesting breaks at the wrong time due to too little data and too drastic changes in the rate of forgetting during early sessions. We thought we could solve this by letting the system estimate how 'good' it thinks its suggestion is and only letting it suggest a break if it estimates above a certain likelihood of giving a correct suggestion.
-We would need a training and a testing session to do this.  SlimStampen claims that they need 3 repetitions to get a good estimate in rate of forgetting. 
+Would we need a training and a testing session to do this or could our user model learn the breaking system in one sessions if we increase the initial rate of forgetting. This way at the start of the first session the change in rate of forgetting should only be positive and no breaks would be suggested at the start of the very first session.
+
+ SlimStampen claims that they need 3 repetitions to get a good estimate in rate of forgetting. 
 
 # Dataset
 We want to use flags of the world in our experiment and are discussing how many flags, from what region (or just a random sample) to ensure enough variation between 'easy' and 'difficult' flags. Thinking about just using all of the 193 flags. 
